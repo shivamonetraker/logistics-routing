@@ -1,0 +1,592 @@
+{
+  "vehicles": [
+    {
+      "id": 2,
+      "start": [
+        150.8344063,
+        -33.804389
+      ],
+      "end": [
+        150.8344063,
+        -33.804389
+      ],
+      "capacity": [
+        50
+      ],
+      "skills": [],
+      "time_window": [
+        3600,
+        72000
+      ]
+    },
+    {
+      "id": 2,
+      "start": [
+        153.1461582,
+        -27.430668
+      ],
+      "end": [
+        153.1461582,
+        -27.430668
+      ],
+      "capacity": [
+        50
+      ],
+      "skills": [],
+      "time_window": [
+        3600,
+        72000
+      ]
+    },
+    {
+      "id": 2,
+      "start": [
+        144.7598172,
+        -37.8409939
+      ],
+      "end": [
+        144.7598172,
+        -37.8409939
+      ],
+      "capacity": [
+        50
+      ],
+      "skills": [],
+      "time_window": [
+        3600,
+        72000
+      ]
+    }
+  ],
+  "jobs": [],
+  "shipments": [
+    {
+      "amount": [
+        1
+      ],
+      "skills": [],
+      "pickup": {
+        "id": 1,
+        "service": 30,
+        "location": [
+          150.8344063,
+          -33.804389
+        ]
+      },
+      "delivery": {
+        "id": 2,
+        "service": 30,
+        "location": [
+          150.9843137,
+          -33.943701
+        ]
+      }
+    },
+    {
+      "amount": [
+        1
+      ],
+      "skills": [],
+      "pickup": {
+        "id": 3,
+        "service": 30,
+        "location": [
+          150.8344063,
+          -33.804389
+        ]
+      },
+      "delivery": {
+        "id": 4,
+        "service": 30,
+        "location": [
+          150.8980477,
+          -34.0015773
+        ]
+      }
+    },
+    {
+      "amount": [
+        1
+      ],
+      "skills": [],
+      "pickup": {
+        "id": 5,
+        "service": 30,
+        "location": [
+          150.8344063,
+          -33.804389
+        ]
+      },
+      "delivery": {
+        "id": 6,
+        "service": 30,
+        "location": [
+          151.0517811,
+          -33.9223592
+        ]
+      }
+    },
+    {
+      "amount": [
+        1
+      ],
+      "skills": [],
+      "pickup": {
+        "id": 7,
+        "service": 30,
+        "location": [
+          150.8344063,
+          -33.804389
+        ]
+      },
+      "delivery": {
+        "id": 8,
+        "service": 30,
+        "location": [
+          150.9081234,
+          -33.8772669
+        ]
+      }
+    },
+    {
+      "amount": [
+        1
+      ],
+      "skills": [],
+      "pickup": {
+        "id": 9,
+        "service": 30,
+        "location": [
+          150.8344063,
+          -33.804389
+        ]
+      },
+      "delivery": {
+        "id": 10,
+        "service": 30,
+        "location": [
+          151.0347182,
+          -33.9596785
+        ]
+      }
+    },
+    {
+      "amount": [
+        2
+      ],
+      "skills": [],
+      "pickup": {
+        "id": 11,
+        "service": 30,
+        "location": [
+          150.8344063,
+          -33.804389
+        ]
+      },
+      "delivery": {
+        "id": 12,
+        "service": 30,
+        "location": [
+          150.9427341,
+          -33.9594231
+        ]
+      }
+    },
+    {
+      "amount": [
+        1
+      ],
+      "skills": [],
+      "pickup": {
+        "id": 13,
+        "service": 30,
+        "location": [
+          150.8344063,
+          -33.804389
+        ]
+      },
+      "delivery": {
+        "id": 14,
+        "service": 30,
+        "location": [
+          150.9228484,
+          -33.8628257
+        ]
+      }
+    },
+    {
+      "amount": [
+        1
+      ],
+      "skills": [],
+      "pickup": {
+        "id": 15,
+        "service": 30,
+        "location": [
+          150.8344063,
+          -33.804389
+        ]
+      },
+      "delivery": {
+        "id": 16,
+        "service": 30,
+        "location": [
+          151.0215392,
+          -33.9352592
+        ]
+      }
+    },
+    {
+      "amount": [
+        1
+      ],
+      "skills": [],
+      "pickup": {
+        "id": 17,
+        "service": 30,
+        "location": [
+          153.1461582,
+          -27.430668
+        ]
+      },
+      "delivery": {
+        "id": 18,
+        "service": 30,
+        "location": [
+          153.1810222,
+          -27.4517961
+        ]
+      }
+    },
+    {
+      "amount": [
+        1
+      ],
+      "skills": [],
+      "pickup": {
+        "id": 19,
+        "service": 30,
+        "location": [
+          153.1461582,
+          -27.430668
+        ]
+      },
+      "delivery": {
+        "id": 20,
+        "service": 30,
+        "location": [
+          153.2075214,
+          -27.5188162
+        ]
+      }
+    },
+    {
+      "amount": [
+        1
+      ],
+      "skills": [],
+      "pickup": {
+        "id": 21,
+        "service": 30,
+        "location": [
+          153.1461582,
+          -27.430668
+        ]
+      },
+      "delivery": {
+        "id": 22,
+        "service": 30,
+        "location": [
+          153.182295,
+          -27.6503764
+        ]
+      }
+    },
+    {
+      "amount": [
+        2
+      ],
+      "skills": [],
+      "pickup": {
+        "id": 23,
+        "service": 30,
+        "location": [
+          153.1461582,
+          -27.430668
+        ]
+      },
+      "delivery": {
+        "id": 24,
+        "service": 30,
+        "location": [
+          153.0414566,
+          -27.6807353
+        ]
+      }
+    },
+    {
+      "amount": [
+        1
+      ],
+      "skills": [],
+      "pickup": {
+        "id": 25,
+        "service": 30,
+        "location": [
+          153.1461582,
+          -27.430668
+        ]
+      },
+      "delivery": {
+        "id": 26,
+        "service": 30,
+        "location": [
+          153.0651686,
+          -27.5727399
+        ]
+      }
+    },
+    {
+      "amount": [
+        1
+      ],
+      "skills": [],
+      "pickup": {
+        "id": 27,
+        "service": 30,
+        "location": [
+          153.1461582,
+          -27.430668
+        ]
+      },
+      "delivery": {
+        "id": 28,
+        "service": 30,
+        "location": [
+          153.041076,
+          -27.6619743
+        ]
+      }
+    },
+    {
+      "amount": [
+        5
+      ],
+      "skills": [],
+      "pickup": {
+        "id": 29,
+        "service": 30,
+        "location": [
+          153.1461582,
+          -27.430668
+        ]
+      },
+      "delivery": {
+        "id": 30,
+        "service": 30,
+        "location": [
+          153.0743044,
+          -27.4646531
+        ]
+      }
+    },
+    {
+      "amount": [
+        2
+      ],
+      "skills": [],
+      "pickup": {
+        "id": 31,
+        "service": 30,
+        "location": [
+          153.1461582,
+          -27.430668
+        ]
+      },
+      "delivery": {
+        "id": 32,
+        "service": 30,
+        "location": [
+          153.0912239,
+          -27.4699936
+        ]
+      }
+    },
+    {
+      "amount": [
+        1
+      ],
+      "skills": [],
+      "pickup": {
+        "id": 33,
+        "service": 30,
+        "location": [
+          153.1461582,
+          -27.430668
+        ]
+      },
+      "delivery": {
+        "id": 34,
+        "service": 30,
+        "location": [
+          153.0685432,
+          -27.4665797
+        ]
+      }
+    },
+    {
+      "amount": [
+        1
+      ],
+      "skills": [],
+      "pickup": {
+        "id": 35,
+        "service": 30,
+        "location": [
+          153.1461582,
+          -27.430668
+        ]
+      },
+      "delivery": {
+        "id": 36,
+        "service": 30,
+        "location": [
+          153.1637062,
+          -27.4293413
+        ]
+      }
+    },
+    {
+      "amount": [
+        1
+      ],
+      "skills": [],
+      "pickup": {
+        "id": 37,
+        "service": 30,
+        "location": [
+          153.1461582,
+          -27.430668
+        ]
+      },
+      "delivery": {
+        "id": 38,
+        "service": 30,
+        "location": [
+          153.0849292,
+          -27.5268331
+        ]
+      }
+    },
+    {
+      "amount": [
+        1
+      ],
+      "skills": [],
+      "pickup": {
+        "id": 39,
+        "service": 30,
+        "location": [
+          144.7598172,
+          -37.8409939
+        ]
+      },
+      "delivery": {
+        "id": 40,
+        "service": 30,
+        "location": [
+          144.8820675,
+          -37.8229389
+        ]
+      }
+    },
+    {
+      "amount": [
+        1
+      ],
+      "skills": [],
+      "pickup": {
+        "id": 41,
+        "service": 30,
+        "location": [
+          144.7598172,
+          -37.8409939
+        ]
+      },
+      "delivery": {
+        "id": 42,
+        "service": 30,
+        "location": [
+          144.8817568,
+          -37.8054555
+        ]
+      }
+    },
+    {
+      "amount": [
+        1
+      ],
+      "skills": [],
+      "pickup": {
+        "id": 43,
+        "service": 30,
+        "location": [
+          144.7598172,
+          -37.8409939
+        ]
+      },
+      "delivery": {
+        "id": 44,
+        "service": 30,
+        "location": [
+          144.9401224,
+          -37.7963025
+        ]
+      }
+    },
+    {
+      "amount": [
+        1
+      ],
+      "skills": [],
+      "pickup": {
+        "id": 45,
+        "service": 30,
+        "location": [
+          144.7598172,
+          -37.8409939
+        ]
+      },
+      "delivery": {
+        "id": 46,
+        "service": 30,
+        "location": [
+          145.1498883,
+          -37.6717158
+        ]
+      }
+    },
+    {
+      "amount": [
+        1
+      ],
+      "skills": [],
+      "pickup": {
+        "id": 47,
+        "service": 30,
+        "location": [
+          144.7598172,
+          -37.8409939
+        ]
+      },
+      "delivery": {
+        "id": 48,
+        "service": 30,
+        "location": [
+          144.9047799,
+          -37.7640937
+        ]
+      }
+    }
+  ]
+}
